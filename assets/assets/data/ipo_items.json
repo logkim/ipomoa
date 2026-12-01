@@ -158,7 +158,7 @@
   {
     "name": "우리투자스팩1호",
     "schedule": "2026.12.02~12.03",
-    "confirmedPrice": "-",
+    "confirmedPrice": "2,000",
     "expectedPrice": "2,000~2,000",
     "competitionRate": "-",
     "underwriter": "우리투자증권",
@@ -170,13 +170,13 @@
   {
     "name": "엔키화이트햇",
     "schedule": "2026.12.01~12.02",
-    "confirmedPrice": "-",
+    "confirmedPrice": "16,500",
     "expectedPrice": "13,000~16,500",
     "competitionRate": "-",
     "underwriter": "신영증권",
     "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2343&l=&page=1",
     "refundDate": "2026.12.04",
-    "listingDate": "",
+    "listingDate": "2026.12.11",
     "memo": ""
   },
   {

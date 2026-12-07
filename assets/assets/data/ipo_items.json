@@ -144,18 +144,6 @@
     "memo": ""
   },
   {
-    "name": "마더스제약",
-    "schedule": "2026.12.08~12.09",
-    "confirmedPrice": "-",
-    "expectedPrice": "11,000~14,500",
-    "competitionRate": "-",
-    "underwriter": "KB증권,NH투자증권",
-    "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2359&l=&page=1",
-    "refundDate": "2026.12.11",
-    "listingDate": "",
-    "memo": ""
-  },
-  {
     "name": "우리투자스팩1호",
     "schedule": "2026.12.02~12.03",
     "confirmedPrice": "2,000",
@@ -357,6 +345,18 @@
     "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2328&l=&page=1",
     "refundDate": "2026.10.26",
     "listingDate": "2026.10.30",
+    "memo": ""
+  },
+  {
+    "name": "티앤이코리아",
+    "schedule": "2026.10.20~10.21",
+    "confirmedPrice": "15,300",
+    "expectedPrice": "12,600~15,300",
+    "competitionRate": "1253.39:1",
+    "underwriter": "신한투자증권",
+    "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2322&l=&page=1",
+    "refundDate": "2026.10.23",
+    "listingDate": "2026.10.29",
     "memo": ""
   }
 ]

@@ -110,13 +110,13 @@
   {
     "name": "데스틴파워",
     "schedule": "2026.12.11~12.14",
-    "confirmedPrice": "-",
+    "confirmedPrice": "6,000",
     "expectedPrice": "8,000~11,000",
     "competitionRate": "-",
     "underwriter": "한국투자증권",
     "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2356&l=&page=1",
     "refundDate": "2026.12.16",
-    "listingDate": "",
+    "listingDate": "2026.12.22",
     "memo": ""
   },
   {
@@ -136,7 +136,7 @@
     "schedule": "2026.12.09~12.10",
     "confirmedPrice": "10,000",
     "expectedPrice": "12,300~16,600",
-    "competitionRate": "-",
+    "competitionRate": "5.22:1",
     "underwriter": "대신증권",
     "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2358&l=&page=1",
     "refundDate": "2026.12.14",

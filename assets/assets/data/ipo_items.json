@@ -1,5 +1,17 @@
 [
   {
+    "name": "피지티",
+    "schedule": "2027.01.26~01.27",
+    "confirmedPrice": "-",
+    "expectedPrice": "15,000~18,000",
+    "competitionRate": "-",
+    "underwriter": "한국투자증권,유안타증권",
+    "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2363&l=&page=1",
+    "refundDate": "2027.01.29",
+    "listingDate": "",
+    "memo": ""
+  },
+  {
     "name": "범한메카텍(구.두산메카텍)",
     "schedule": "2027.01.25~01.26",
     "confirmedPrice": "-",
@@ -48,6 +60,18 @@
     "memo": ""
   },
   {
+    "name": "제이앤티지",
+    "schedule": "2027.01.13~01.14",
+    "confirmedPrice": "-",
+    "expectedPrice": "21,000~26,000",
+    "competitionRate": "-",
+    "underwriter": "대신증권,NH투자증권",
+    "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2366&l=&page=1",
+    "refundDate": "2027.01.18",
+    "listingDate": "",
+    "memo": ""
+  },
+  {
     "name": "BNK스팩4호",
     "schedule": "2027.01.11~01.12",
     "confirmedPrice": "-",
@@ -60,23 +84,11 @@
     "memo": ""
   },
   {
-    "name": "피지티",
-    "schedule": "2026.12.17~12.18",
-    "confirmedPrice": "-",
-    "expectedPrice": "18,000~20,000",
-    "competitionRate": "-",
-    "underwriter": "한국투자증권,유안타증권",
-    "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2363&l=&page=1",
-    "refundDate": "2026.12.22",
-    "listingDate": "",
-    "memo": ""
-  },
-  {
     "name": "제논",
     "schedule": "2026.12.14~12.15",
     "confirmedPrice": "8,000",
     "expectedPrice": "9,700~12,200",
-    "competitionRate": "-",
+    "competitionRate": "123.88:1",
     "underwriter": "삼성증권",
     "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2341&l=&page=1",
     "refundDate": "2026.12.17",
@@ -88,7 +100,7 @@
     "schedule": "2026.12.14~12.15",
     "confirmedPrice": "11,500",
     "expectedPrice": "9,500~11,500",
-    "competitionRate": "-",
+    "competitionRate": "1795.57:1",
     "underwriter": "미래에셋증권",
     "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2362&l=&page=1",
     "refundDate": "2026.12.17",
@@ -100,7 +112,7 @@
     "schedule": "2026.12.11~12.14",
     "confirmedPrice": "6,000",
     "expectedPrice": "8,000~11,000",
-    "competitionRate": "-",
+    "competitionRate": "41.38:1",
     "underwriter": "한국투자증권",
     "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2356&l=&page=1",
     "refundDate": "2026.12.16",
@@ -345,18 +357,6 @@
     "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2322&l=&page=1",
     "refundDate": "2026.10.23",
     "listingDate": "2026.10.29",
-    "memo": ""
-  },
-  {
-    "name": "크리에이츠",
-    "schedule": "2026.10.20~10.21",
-    "confirmedPrice": "15,000",
-    "expectedPrice": "15,000~18,000",
-    "competitionRate": "6.92:1",
-    "underwriter": "삼성증권",
-    "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2323&l=&page=1",
-    "refundDate": "2026.10.23",
-    "listingDate": "2026.10.30",
     "memo": ""
   }
 ]

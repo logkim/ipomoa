@@ -1,5 +1,17 @@
 [
   {
+    "name": "바이다",
+    "schedule": "2027.02.02~02.03",
+    "confirmedPrice": "-",
+    "expectedPrice": "7,000~9,000",
+    "competitionRate": "-",
+    "underwriter": "NH투자증권",
+    "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2367&l=&page=1",
+    "refundDate": "2027.02.05",
+    "listingDate": "",
+    "memo": ""
+  },
+  {
     "name": "피지티",
     "schedule": "2027.01.26~01.27",
     "confirmedPrice": "-",
@@ -345,18 +357,6 @@
     "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2328&l=&page=1",
     "refundDate": "2026.10.26",
     "listingDate": "2026.10.30",
-    "memo": ""
-  },
-  {
-    "name": "티앤이코리아",
-    "schedule": "2026.10.20~10.21",
-    "confirmedPrice": "15,300",
-    "expectedPrice": "12,600~15,300",
-    "competitionRate": "1253.39:1",
-    "underwriter": "신한투자증권",
-    "detailUrl": "http://www.38.co.kr/html/fund/?o=v&no=2322&l=&page=1",
-    "refundDate": "2026.10.23",
-    "listingDate": "2026.10.29",
     "memo": ""
   }
 ]
